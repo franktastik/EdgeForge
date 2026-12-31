@@ -1,0 +1,11 @@
+name: EdgeForge macOS
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  simulation:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew install verilator
+      - run: bash run.sh
