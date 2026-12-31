@@ -1,0 +1,8 @@
+obj_*/
+.venv/
+data/
+run.bin
+local-results.log
+__pycache__/
+*.pyc
+.DS_Store
