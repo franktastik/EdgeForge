@@ -1,0 +1,24 @@
+Linux x86_64
+Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261210-bbb60a4 (mod)
+2.3.5
+PASS lanes=1 vectors=1000 outputs=16000 compute_cycles=512
+PASS lanes=4 vectors=1000 outputs=16000 compute_cycles=128
+PASS lanes=8 vectors=1000 outputs=16000 compute_cycles=64
+STEPS=64
+window=8 ticks=4346625 spills=280 hot_reads=2700 cold_reads=7980 replays=0
+PASS 32768 logits, max absolute error 1.4210854715202004e-14
+window=2 ticks=4346625 spills=310 hot_reads=945 cold_reads=9765 replays=0
+window=0 ticks=4346625 spills=305 hot_reads=2195 cold_reads=8510 replays=0
+Parity error detected, discarding partial output and replaying from BOS
+window=0 ticks=6545931 spills=450 hot_reads=3222 cold_reads=10367 replays=1
+PASS identical logits across windows and fault recovery
+Original-weight top-1 agreement on quantized prefixes: 54 / 64
+STEPS=512
+window=8 ticks=34772993 spills=2520 hot_reads=22860 cold_reads=636300 replays=0
+PASS 262144 logits, max absolute error 3.197442310920451e-14
+window=2 ticks=34772993 spills=2550 hot_reads=7665 cold_reads=651525 replays=0
+window=0 ticks=34772993 spills=2545 hot_reads=18715 cold_reads=640470 replays=0
+Parity error detected, discarding partial output and replaying from BOS
+window=0 ticks=52185483 spills=3810 hot_reads=28002 cold_reads=797699 replays=1
+PASS identical logits across windows and fault recovery
+Original-weight top-1 agreement on quantized prefixes: 428 / 512
